@@ -173,10 +173,6 @@ export const EXPERIENCES: ExperienceEntry[] = [
     type: "Onsite Internship",
     period: "May 2026 – Jul 2026",
     status: "Completed",
-    patentOrCert: {
-      type: "certificate",
-      label: "Certificate of Completion",
-    },
     highlights: [
       "Led a production-scale hybrid RAG pipeline indexing 50,000 documents into 50,003 retrieval chunks using BM25, HNSW, and Qwen3-Embedding-4B (2560-dim embeddings), with top-15 hybrid retrieval and multi-query retrieval.",
       "Implemented multi-stage reranking using Qwen3-Reranker-4B, ColBERT, and Reciprocal Rank Fusion (RRF), improving Recall@15 by 66.4% over baseline retrieval.",
