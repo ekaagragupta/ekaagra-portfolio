@@ -3,6 +3,8 @@
  * Single source of truth for text, links, experiences, projects, and research.
  */
 
+import src from "gsap-trial/src/index";
+
 export interface MediaItem {
   src?: string;
   alt: string;
@@ -110,6 +112,30 @@ export const ABOUT_CONTENT = {
 };
 
 export const EXPERIENCES: ExperienceEntry[] = [
+  {
+    id: "iit-jammu",
+    role: "Artificial Intelligence Intern",
+    organization: "Indian Institute of Technology Jammu (IIT Jammu)",
+    location: "Jammu, India",
+    type: "Research Internship",
+    period: "Dec 2026 – Present",
+    status: "Present",
+    highlights: [
+        "Engineering an agriculture-focused Graph-RAG architecture using Python, Knowledge Graphs (KGs), hybrid retrieval (BM25 + dense embeddings), and graph-based entity relationships for knowledge-grounded, multi-hop reasoning.",
+
+        "Developing an end-to-end NER–RE–KG pipeline involving domain-specific text preprocessing, Transformer-based NER fine-tuning using Hugging Face, relation extraction, entity resolution, and ontology-driven knowledge graph construction.",
+
+        "Building iMD reasoning datasets through KG-grounded MCQ/QA generation, LLM-based answer synthesis, multi-hop reasoning, and evidence attribution; investigating knowledge-base augmentation to bridge sparse graph triples (~1K) with large-scale question datasets."
+    ],
+    media: [
+      {
+        src: "/media/iit-jammu.jpg",
+        alt: "IIT Jammu Research Project",
+        caption: "Graph-RAG architecture for agriculture-focused applications",
+        aspectRatio: "video",
+      },
+    ],
+  },
   {
     id: "csir-nidsa",
     role: "AI Research Intern",
