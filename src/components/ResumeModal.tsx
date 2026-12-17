@@ -59,7 +59,7 @@ export function ResumeModal({ isOpen, onClose }: ResumeModalProps) {
             href={PERSONAL_INFO.links.resume}
             target="_blank"
             rel="noopener noreferrer"
-            download="Ekaagra_Gupta_Resume.pdf"
+            download="resume.pdf"
             className="px-4 py-2 bg-[#ff2d78] text-white font-semibold rounded hover:bg-white hover:text-black transition-colors inline-flex items-center gap-1.5 shadow-[0_0_15px_rgba(255,45,120,0.3)]"
           >
             <span>DOWNLOAD RESUME PDF</span>
