@@ -114,7 +114,7 @@ export const ABOUT_CONTENT = {
 export const EXPERIENCES: ExperienceEntry[] = [
   {
     id: "iit-jammu",
-    role: "Artificial Intelligence Intern",
+    role: "Artificial Intelligence Intern- Project MIRA",
     organization: "Indian Institute of Technology Jammu (IIT Jammu)",
     location: "Jammu, India",
     type: "Research Internship",
@@ -138,7 +138,7 @@ export const EXPERIENCES: ExperienceEntry[] = [
   },
   {
     id: "csir-nidsa",
-    role: "AI Research Intern - Project MIRA",
+    role: "AI Research Intern",
     organization: "CSIR - National Institute of Data Science and AI (CSIR-NIDSA)",
     location: "Remote / Research Labs",
     type: "Computer Vision & Deep Learning",
