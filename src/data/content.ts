@@ -138,7 +138,7 @@ export const EXPERIENCES: ExperienceEntry[] = [
   },
   {
     id: "csir-nidsa",
-    role: "AI Research Intern",
+    role: "AI Research Intern - Project MIRA",
     organization: "CSIR - National Institute of Data Science and AI (CSIR-NIDSA)",
     location: "Remote / Research Labs",
     type: "Computer Vision & Deep Learning",
