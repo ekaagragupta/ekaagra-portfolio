@@ -288,7 +288,30 @@ export const RESEARCH_AND_PUBLICATIONS: ResearchEntry[] = [
     status: "Published",
     description: "Novel hybrid explainable regression paradigm combining temporal generative emission models with transparent risk estimators.",
   },
-
+{
+category: "Patent",
+title:"Student Excellence Award - Semester 3",
+venueOrAssignee:"Manipal University Jaipur",
+year:"2026",
+status:"Awarded",
+description:"Recognized for outstanding academic performance, research contributions, and leadership in AI/ML internship at MNIT Jaipur and Ethify  .",
+},
+{
+category: "Patent",
+title:"Innovation Ambassador Honor - Ministry of Education, India",
+venueOrAssignee:"Innovation Ambassador Program, Ministry of Education, India",
+year:"2026",
+status:"Awarded",
+description:"Selected as an Innovation Ambassador for exceptional contributions to AI/ML research and innovation, representing the Ministry of Education's initiative to promote technological advancements to represent E-cell of Manipal University Jaipur.",
+},
+{
+category: "Patent",
+title:"Student Excellence Award - Semester 4",
+venueOrAssignee:"Manipal University Jaipur",
+year:"2026",
+status:"Awarded",
+description:"Recognized for exceptional academic performance, research contributions, and Patent publication (GETHER) in AI/ML.",
+},
   {
     category: "Peer Review",
     title: "Peer Reviewer — ICGST 2026",
@@ -297,6 +320,7 @@ export const RESEARCH_AND_PUBLICATIONS: ResearchEntry[] = [
     status: "Reviewer",
     description: "Invited reviewer evaluating contemporary research in machine learning, signal processing, and intelligent autonomous systems.",
   },
+
 ];
 
 export const LEADERSHIP: LeadershipEntry[] = [
@@ -376,6 +400,8 @@ export const TECHNICAL_SKILLS = {
     { title: "Data Structures and Algorithms Design", issuer: "SWAYAM - NPTEL" },
     { title: "Generative AI Studio", issuer: "Google Cloud" },
     { title: "Design and Analysis of Algorithms", issuer: "SWAYAM - NPTEL" },
+    { title: "Deep Learning for Computer Vision", issuer: "Coursera - National Research University Higher School of Economics" },
+    { title : "Red Hat Certified System Administrator (RHCSA)", issuer: "Red Hat" },
   ],
 };
 
