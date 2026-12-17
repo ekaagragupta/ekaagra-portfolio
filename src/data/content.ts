@@ -196,10 +196,6 @@ export const EXPERIENCES: ExperienceEntry[] = [
     type: "Research & Optimization",
     period: "May 2026 – Jul 2026",
     status: "Completed",
-    patentOrCert: {
-      type: "certificate",
-      label: "Certificate of Completion",
-    },
     highlights: [
       "Evaluated hybrid retrieval using Qwen3-Embedding-4B with BM25, RRF, and multiple neural reranking strategies (Qwen3-Reranker-4B, ColBERT), profiling GPU and host-memory consumption, latency, and throughput across retrieval, embedding, reranking, and inference stages.",
       "Investigated trade-offs between retrieval quality, latency, and memory footprint across configurations to inform memory-aware deployment optimization on resource-constrained inference pods.",
@@ -221,10 +217,6 @@ export const EXPERIENCES: ExperienceEntry[] = [
     type: "Computer Vision & Edge ML",
     period: "Mar 2026 – May 2026",
     status: "Completed",
-    patentOrCert: {
-      type: "certificate",
-      label: "Certificate of Completion",
-    },
     highlights: [
       "Built a multi-frame (3+1) super-resolution reconstruction pipeline for satellite imagery, combining optical flow with Fourier-based neural warping to reconstruct 64×64 → 256×256 high-resolution detail, with a custom GPU-optimized dataset and training pipeline.",
       "Explored lightweight object detection (MobileNet SSD) and real-time anomaly detection for traffic analysis, evaluating ROS, TensorFlow Lite, and OpenCV for on-device inference.",
